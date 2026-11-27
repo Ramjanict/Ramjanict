@@ -158,15 +158,20 @@ Zero-dependency recursive split-pane layout manager that models viewports as a b
 
 ### 🧩 More Projects
 
-| Project | Stack | Description | Links |
-|---|---|---|---|
-| **Doctor Appointment System** | React, Node.js, Express, MongoDB, JWT, Stripe, Cloudinary | Role-based platform for Admin, Doctor and Patient with booking, rescheduling and Stripe visit-fee payments. | [Live](https://doctor-appointments-book.vercel.app/) · [Code](https://github.com/Ramjanict/Doctor-appointment-booking-app) |
-| **E-Commerce Platform** | React, Node.js, Express, MongoDB, JWT, Stripe, Cloudinary | MERN store with admin inventory and order management, search, sort, category filters, cart and Stripe checkout. | [Live](https://fullstack-ecommerce-mern-app-usvm.vercel.app/) · [Code](https://github.com/Ramjanict/Fullstack-Ecommerce-MERN-APP) |
-| **Room Booking System** | React, Node.js, Express, MongoDB, JWT | Hotel reservation app with real-time room availability, guest profiles and role-based booking. | [Live](https://room-book-front.vercel.app/) · [Code](https://github.com/Ramjanict/Room-Booking-System) |
-| **Book Management App** | React, TypeScript, Node.js, Express, MongoDB | Book catalog with CRUD, pagination, filtering, standardized API errors and form validation. | [Live](https://book-management-app-two.vercel.app/) · [Code](https://github.com/Ramjanict/Book-management-app) |
-| **Block Graph** | React, TypeScript, Tailwind CSS | Draggable parent–child block visualizer with dynamic dashed connectors. | [Live](https://block-graph-seven.vercel.app/) · [Code](https://github.com/Ramjanict/Block-Graph) |
-| **Relationship Visualizer** | React, TypeScript, Tailwind CSS | Real-time graph renderer that turns valid person objects into age-styled nodes. | [Live](https://relationship-visualizer.vercel.app) · [Code](https://github.com/Ramjanict/Relationship-Visualizer) |
-| **Square Video Player** | React, TypeScript, Tailwind CSS, HTML5 Video | Custom square-format video player with dynamic controls and scrubber. | [Live](https://square-video-player.vercel.app) · [Code](https://github.com/Ramjanict/Square-Video-Player) |
+| Project | Description | Links |
+|---|---|---|
+| **Voltix ElectroMart — Modern Fullstack E-Commerce Platform** | Production-ready electronics store built end-to-end in 100% TypeScript with React 19, NestJS, Neon Serverless PostgreSQL, Prisma ORM and Stripe payments. | [Code](https://github.com/Ramjanict/Voltix) |
+| **GymFlow — Multi-Tenant Gym Scheduling & Membership SaaS** | Enterprise SaaS for gym chains and fitness studios: businesses register, run multiple branches, manage trainers and schedule recurring classes, with transactional row-level locks to prevent class overbooking. | [Code](https://github.com/Ramjanict/GymFlow) |
+| **Vitalis — AI-Powered Health & Wellness Admin Dashboard** | Responsive healthcare dashboard built with Next.js 16, React 19, Tailwind CSS and Redux Toolkit: patient monitoring, wearable integrations, AI health companion logs, nutrition tracking and wellness nudges. | [Code](https://github.com/Ramjanict/Vitalis-Health) |
+| **ENERGHX™ — Clean-Tech & Net-Zero Energy Management Platform** | Enterprise clean-tech web platform for thermal comfort modeling, indoor air quality simulation, renewable microgrid sizing and net-zero energy management. | [Code](https://github.com/Ramjanict/ENERGHX) |
+| **Folio — Lending Library** | Readers browse the catalog and request loans, authors file manuscripts, and admins publish books, manage members and run the loan desk. | [Code](https://github.com/Ramjanict/Folio) |
+| **NodeFlow — Interactive Block Graph Builder** | Zero-dependency visual node editor (React, TypeScript, Tailwind CSS) to create, connect and drag hierarchical block graphs on a canvas. | [Live](https://block-graph-seven.vercel.app/) · [Code](https://github.com/Ramjanict/Block-Graph) |
+| **NodeLink — Real-Time Relationship Graph Visualizer** | Turns plain-text person objects into a live, interactive relationship graph as you type. | [Live](https://relationship-visualizer.vercel.app) · [Code](https://github.com/Ramjanict/Relationship-Visualizer) |
+| **Doctor Appointment System** | MERN platform for Admin, Doctor and Patient with booking, rescheduling and Stripe visit-fee payments. | [Live](https://doctor-appointments-book.vercel.app/) · [Code](https://github.com/Ramjanict/Doctor-appointment-booking-app) |
+| **E-Commerce Platform** | MERN store with admin inventory and order management, search, sort, category filters, cart and Stripe checkout. | [Live](https://fullstack-ecommerce-mern-app-usvm.vercel.app/) · [Code](https://github.com/Ramjanict/Fullstack-Ecommerce-MERN-APP) |
+| **Room Booking System** | Hotel reservation app with real-time room availability, guest profiles and role-based booking. | [Live](https://room-book-front.vercel.app/) · [Code](https://github.com/Ramjanict/Room-Booking-System) |
+| **Book Management App** | React, TypeScript and Express app with CRUD, pagination, filtering, standardized API errors and form validation. | [Live](https://book-management-app-two.vercel.app/) · [Code](https://github.com/Ramjanict/Book-management-app) |
+| **Square Video Player** | Custom square-format video player with dynamic controls and scrubber (React, TypeScript, HTML5 Video). | [Live](https://square-video-player.vercel.app) · [Code](https://github.com/Ramjanict/Square-Video-Player) |
 
 💡 *Explore more on my **[Portfolio Website](https://ramjan-portfolio.vercel.app/)**.*
 
