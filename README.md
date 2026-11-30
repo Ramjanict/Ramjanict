@@ -46,6 +46,7 @@
   <img src="https://img.shields.io/static/v1?message=REST%20API&logo=fastapi&label=&color=009688&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="REST API" />
   <img src="https://img.shields.io/static/v1?message=JWT&logo=jsonwebtokens&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="JWT" />
   <img src="https://img.shields.io/static/v1?message=Socket.IO&logo=socketdotio&label=&color=010101&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Socket.IO" />
+  <img src="https://img.shields.io/static/v1?message=WebSockets&logo=socketdotio&label=&color=010101&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="WebSockets" />
 </div>
 
 #### Databases
@@ -88,7 +89,7 @@
 #### Full Stack Developer — Softvence Agency
 📍 Dhaka, Bangladesh | 📅 January 2024 – Present
 
-- Built and maintained 5+ full-stack web applications serving thousands of users with React, Next.js, TypeScript, NestJS, Express.js, PostgreSQL and MongoDB.
+- Built and maintained 30+ full-stack web applications serving thousands of users with React, Next.js, TypeScript, NestJS, Express.js, PostgreSQL and MongoDB.
 - Developed LMS features including role-based permissions and real-time data synchronization.
 - Designed and shipped REST APIs with request validation, pagination, filtering and centralized error handling.
 - Implemented secure JWT authentication (access and refresh tokens) and RBAC across multiple applications.
